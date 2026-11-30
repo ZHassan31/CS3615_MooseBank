@@ -1,0 +1,37 @@
+# Eclipse workspace metadata - machine-specific state, regenerated on import
+.metadata/
+
+# Eclipse per-project metadata (regenerated on import)
+.classpath
+.project
+.settings/
+bin/
+
+# Compiled Java output
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+# Build tool output
+target/
+build/
+out/
+.gradle/
+
+# IDE / editor state
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*~
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
